@@ -2,7 +2,7 @@
 
 **`Software Engineering Student`**
 
-👋 Olá! Me chamo Leonardo Mendes, tenho 24 anos e sou um estudante brasileiro de <strong>Engenharia de Software na Unicatólica do RN</strong>. Tenho grande interesse pelas áreas de <strong>GameDev e Cybersecurity</strong> e, recentemente, comecei a estudar <strong>Eletrônica, Sistemas Embarcados e IoT (Internet das Coisas)</strong>. Gosto de tecnologia e criação, e por isso criei um canal no YouTube chamado Leozituw, onde compartilho vídeos do meu processo de desenvolvimento de jogos.
+👋 Olá! Me chamo Leonardo Mendes, tenho 24 anos e sou um estudante brasileiro de <strong>Engenharia de Software na Unicatólica do RN</strong>. Tenho grande interesse pelas áreas de <strong>GameDev e Cybersecurity</strong> e, recentemente, comecei a estudar <strong>Eletrônica, Sistemas Embarcados e IoT (Internet das Coisas)</strong>. Gosto de tecnologia e criação, e por isso criei um canal no YouTube chamado [Leozituw](https://www.youtube.com/@Leozituw), onde compartilho vídeos do meu processo de desenvolvimento de jogos.
 
 ## ⚡ Tecnologias
 
