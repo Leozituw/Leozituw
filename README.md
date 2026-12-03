@@ -1,18 +1,18 @@
 # 👨🏻‍💻 Opaa, eu me chamo Leonardo!
 
-**`Desenvolvedor FullStack`**
+**`Software Engineering Student`**
 
-👋 Olá! Me chamo Leonardo Mendes, tenho 23 anos e sou do Rio Grande do Norte, Brasil. Atualmente estudo <strong>Desenvolvimento Fullstack</strong> pelo curso da Rocketseat. Também me aventuro no mundo de <strong>GameDev e Cybersecurity</strong>. Me interesso bastante por tecnologia e criação, e por isso criei um canal no YouTube chamado [Leozituw](https://www.youtube.com/@Leozituw), onde compartilho vídeos do meu processo de desenvolvimento de um jogo no GameMaker.
+👋 Olá! Me chamo Leonardo Mendes, tenho 24 anos e sou um estudante brasileiro de <strong>Engenharia de Software na Unicatólica do RN</strong>. Tenho grande interesse pelas áreas de <strong>GameDev e Cybersecurity</strong> e, recentemente, comecei a estudar <strong>Eletrônica, Sistemas Embarcados e IoT (Internet das Coisas)</strong>. Gosto de tecnologia e criação, e por isso criei um canal no YouTube chamado Leozituw, onde compartilho vídeos do meu processo de desenvolvimento de jogos.
 
 ## ⚡ Tecnologias
 
 <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTE2MjEzaHpkbXE5ZXZuNHh5b2hkeDN0ZDZjaGowb2c3OGdva3djMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2HWZYb4StLw99NXl2u/giphy.gif" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right"> 
 
 ### 💻 Linguagens
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,py)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,py,c)](https://skillicons.dev)
 
 ### 🛠️ Ferramentas
-[![My Skills](https://skillicons.dev/icons?i=vscode,gamemakerstudio,git,github,figma,kali)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vscode,gamemakerstudio,git,github,kali)](https://skillicons.dev)
 
 ---
 
@@ -34,28 +34,7 @@ Aqui eu compartilho o que venho aprendendo, desde os primeiros estudos até os p
 
 ---
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200px"
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Leozituw&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-  <img 
-    alt="GitHub Stats" 
-    height="200px"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leozituw&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-</p>
-
-<br/>
-<br/>
-
----
-
-## 📧 Contatos
+### 📧 Contatos
 <p align="left">
   <a href="https://www.youtube.com/@Leozituw?sub_confirmation=1">
   <img src="https://img.shields.io/badge/-Youtube-FF0000?logo=youtube&logoColor=white&logoWidth=38" title="Meu Canal" alt="Youtube"/></a>
@@ -66,4 +45,5 @@ Aqui eu compartilho o que venho aprendendo, desde os primeiros estudos até os p
 </p>
 
   **`< by.leozituw@gmail.com >`**
-
+  
+  ---
